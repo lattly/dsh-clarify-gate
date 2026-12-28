@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-clarify-gate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "先问后做：在执行类工具前强制澄清细节，达到 95% 信心并获得最终确认后才解锁。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "gate-core.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

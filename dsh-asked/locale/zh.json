@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "先问后做 · 95% 确认门控",
+    "description": "默认对每个新任务启用“先问后做”硬门控：模型先用原生卡片澄清关键细节并评估信心，只有达到 95% 且你在最终确认卡片选择“开始执行”后，才放行执行类工具；未解锁前只按名称白名单放行部分专用只读工具、ask_user_question 和 clarify_gate。用 /clarify off|on|skip|status 临时控制：卡片底部“跳过”不解锁，/clarify skip 才绕过当前或下一条任务；新任务默认重新锁定，状态仅存于当前进程。PTC 的 run_code 默认整体拦截，请用“标准模式”或 /clarify off。"
+  }
+}

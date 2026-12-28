@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Clarify before execute · 95% gate",
+    "description": "Enables a default-on, host-enforced clarification gate for new tasks: the model clarifies details through native question cards, and execution tools unlock only after 95% confidence and your choice of 开始执行 (Start execution) in the final confirmation card. Before unlock, only the named allowlist of dedicated read-only tools, ask_user_question, and clarify_gate are allowed. Use /clarify off, /clarify on, /clarify skip, and /clarify status for temporary control: the card's 跳过 (Skip) button does not unlock, while /clarify skip bypasses the current or next task. New tasks lock again, and state is process-local. PTC run_code is blocked by default; use 标准模式 (Standard mode) or /clarify off. Runtime prompts, question cards, choices, and command replies are in Simplified Chinese."
+  }
+}

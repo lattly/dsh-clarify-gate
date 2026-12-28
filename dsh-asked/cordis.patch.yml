@@ -1,0 +1,23 @@
+- insert:
+    - id: clarify-gate
+      name: '@local/dsh-clarify-gate'
+      config:
+        enabled: true
+        threshold: 95
+        readonlyTools:
+          - read
+          - read_image
+          - glob
+          - grep
+          - web_search
+          - web_fetch
+          - skill
+          - todo_write
+          - cordis_inspect
+          - list_mcp_resources
+          - list_mcp_resource_templates
+          - read_mcp_resource
+          - list_agents
+          - list_subagent_models
+          - get_goal
+          - load_workspace_dependencies
